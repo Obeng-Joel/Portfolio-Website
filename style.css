@@ -1,0 +1,93 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+nav {
+  display: flex;
+  justify-content: space-around;
+  background-image: linear-gradient(to right, rgb(3, 2, 70), rgb(59, 3, 122));
+  color: white;
+  padding: 20px 0;
+}
+
+.logo {
+  font-size: 20px;
+  font-family: "Playwrite AU QLD", cursive;
+}
+
+nav ul {
+  display: flex;
+  gap: 17px;
+  align-items: center;
+
+}
+
+nav ul li {
+  list-style-type: none;
+  font-size: 17px;
+  font-family: "Roboto", sans-serif;
+}
+
+.hero {
+  background-image: linear-gradient(to right, rgb(160, 255, 239),rgb(150, 62, 233));
+  height: 65vh;
+  margin: 0px;
+  padding: px0;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  font-family: "Roboto", sans-serif;
+  
+
+}
+
+.hero-left .one {
+  font-size: 60px;
+  vertical-align: top;
+  color: rgb(53, 3, 53);
+  font-weight: bold;
+}
+
+
+.hero-left .two {
+  font-size: 40px;
+}
+
+.bold {
+  font-weight: bold;
+}
+.hero-right {
+  vertical-align: top;
+  border-radius:12px;
+  height: 45vh;
+  width: 70vh;
+  /* background-color: aqua; */
+
+}
+.joel{
+  object-fit: cover;
+  height: 100%;
+  width: 100%;
+  object-position: center 29%;
+  border-radius: 14px;
+  
+}
+
+.btn {
+  color: white;
+  background-color: blueviolet;
+  border: 1px solid purple;
+  padding: 7px 6px;
+  border-radius: 9px;
+  font-weight: bold;
+  cursor: pointer;
+  font-size: 13px;
+  font-family: "Roboto", sans-serif;
+  
+
+}
+
+.btn-container {
+  padding-top: 9px;
+}
